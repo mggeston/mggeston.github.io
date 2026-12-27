@@ -1,0 +1,7 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["393A9398MA.com.waychain.lockedtest"], "components": [{ "/": "/waychain-glasses*" }] }
+    ]
+  }
+}
